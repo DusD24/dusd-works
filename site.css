@@ -197,7 +197,6 @@ figcaption p { margin-top: .35rem; color: var(--muted); font-weight: 650; }
 .platform-card a { display: inline-flex; align-items: center; gap: .4rem; min-height: 44px; font-weight: 900; }
 .status { padding: .15rem .6rem; border: 1.5px solid var(--ink); border-radius: 99rem; font-size: .8rem; font-weight: 900; }
 .status-live { background: #bfe6b0; }
-.status-beta { background: var(--yellow); }
 .status-dev { background: #e7dcf5; }
 
 .footer-links { display: flex; flex-wrap: wrap; gap: 0 1.5rem; }
